@@ -1,5 +1,5 @@
 # musicForProgramming
-Stream musicforprogramming.net directly in your terminal!
+Stream musicforprogramming.net directly in your terminal! You can also mark your favorite episodes locally.
 
 > Forked from [isdampe/music-for-programming](https://github.com/isdampe/music-for-programming) by Richard Denton (`isdampe`), originally licensed under the MIT License.
 
@@ -69,6 +69,7 @@ Use the arrow keys to move up and down between albums.
 ```Enter:``` To select an album  
 ```P:``` To toggle play / pause on music  
 ```R:``` To toggle rain on/off  
+```F:``` To toggle favorite on the selected album  
 ```Q:``` To quit
 
 ## Attribution & License
